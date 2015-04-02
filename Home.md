@@ -7,4 +7,5 @@ If you'd like to contribute to this project, please take a few moments to review
 
 * [How to Contribute](How-to-Contribute)
 * [How to try local changes](how-to-try-local-changes)
+* [How to run test cases locally](how-to-run-test-cases-locally)
 * [How to Publish Changes](How-to-Publish-Changes)
