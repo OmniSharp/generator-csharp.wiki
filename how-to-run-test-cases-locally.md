@@ -6,4 +6,4 @@ There are a few things that need to be installed to get the test cases to run. Y
  - ```npm install mocha```
  - ```npm install chalk```
 
-After that you should be able to execute ```npm test``` to run the test cases.
+After that you should be able to execute ```npm test``` to run the test cases from the ```generator-csharp``` directory.
